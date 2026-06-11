@@ -1,0 +1,150 @@
+:root,
+[data-theme='light'] {
+  --bg-gradient-start: #eef4fb;
+  --bg-gradient-end: #f8fafc;
+  --text-primary: #1f2937;
+  --text-secondary: #5b6472;
+  --text-muted: #7a8494;
+  --heading: #1e3a5f;
+  --surface: #ffffff;
+  --surface-muted: #f9fafb;
+  --surface-form: #f3f4f6;
+  --border: #d7dee8;
+  --border-light: #e5e7eb;
+  --input-border: #cbd5e1;
+  --shadow: 0 8px 24px rgba(30, 58, 95, 0.08);
+  --accent-green-start: #4caf50;
+  --accent-green-end: #43a047;
+  --accent-blue-start: #3b82f6;
+  --accent-blue-end: #2563eb;
+  --error-bg: #fef2f2;
+  --error-border: #fecaca;
+  --error-text: #b91c1c;
+  --milestone-passed-bg: #f0fdf4;
+  --milestone-passed-border: #bbf7d0;
+  --milestone-upcoming-bg: #fffbeb;
+  --milestone-upcoming-border: #fde68a;
+  --highlight: #ffeb3b;
+  --highlight-fg: #1f2937;
+  --text-on-accent: #ffffff;
+  --divider-muted: #9aa3af;
+  --link: #2563eb;
+  --comparison-gap-bg: #eff6ff;
+  --comparison-gap-border: #bfdbfe;
+  --comparison-gap-text: #1e3a8a;
+  --comparison-gap-accent: #3b82f6;
+  --retirement-pending-bg: #eff6ff;
+  --retirement-pending-border: #93c5fd;
+  --retirement-retired-bg: #f0fdf4;
+  --retirement-retired-border: #86efac;
+  --achievement-unlocked-start: #fffbeb;
+  --success: #16a34a;
+  --danger: #ef4444;
+  --danger-border-hover: #fecaca;
+  --accent-purple-start: #a855f7;
+  --accent-purple-end: #9333ea;
+  --focus-ring: #2563eb;
+  --active-bg: #1e3a5f;
+  --active-fg: #ffffff;
+  --active-border: #1e3a5f;
+  --tooltip-bg: #1e3a5f;
+  --tooltip-fg: #ffffff;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg-gradient-start: #0f172a;
+  --bg-gradient-end: #111827;
+  --text-primary: #f3f4f6;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --heading: #e2e8f0;
+  --surface: #1e293b;
+  --surface-muted: #243044;
+  --surface-form: #1a2332;
+  --border: #334155;
+  --border-light: #3b4a63;
+  --input-border: #475569;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --accent-green-start: #22c55e;
+  --accent-green-end: #16a34a;
+  --accent-blue-start: #3b82f6;
+  --accent-blue-end: #2563eb;
+  --error-bg: #450a0a;
+  --error-border: #7f1d1d;
+  --error-text: #fca5a5;
+  --milestone-passed-bg: #14532d;
+  --milestone-passed-border: #166534;
+  --milestone-upcoming-bg: #451a03;
+  --milestone-upcoming-border: #92400e;
+  --highlight: #ca8a04;
+  --highlight-fg: #ffffff;
+  --text-on-accent: #ffffff;
+  --divider-muted: #64748b;
+  --link: #60a5fa;
+  --comparison-gap-bg: #1e3a5f;
+  --comparison-gap-border: #3b82f6;
+  --comparison-gap-text: #bfdbfe;
+  --comparison-gap-accent: #93c5fd;
+  --retirement-pending-bg: #1e3a5f;
+  --retirement-pending-border: #3b82f6;
+  --retirement-retired-bg: #14532d;
+  --retirement-retired-border: #22c55e;
+  --achievement-unlocked-start: #451a03;
+  --success: #4ade80;
+  --danger: #f87171;
+  --danger-border-hover: #7f1d1d;
+  --accent-purple-start: #9333ea;
+  --accent-purple-end: #7e22ce;
+  --focus-ring: #60a5fa;
+  --active-bg: #2563eb;
+  --active-fg: #ffffff;
+  --active-border: #2563eb;
+  --tooltip-bg: #f1f5f9;
+  --tooltip-fg: #0f172a;
+  color-scheme: dark;
+}
+
+:root {
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-primary);
+  background: linear-gradient(
+    180deg,
+    var(--bg-gradient-start) 0%,
+    var(--bg-gradient-end) 220px,
+    var(--bg-gradient-end) 100%
+  );
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+select,
+textarea {
+  color: var(--text-primary);
+  background-color: var(--surface);
+}
